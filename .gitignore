@@ -1,0 +1,9 @@
+# runtime
+logs/*.log
+state/*.json
+config/*.json
+
+# python
+__pycache__/
+*.pyc
+.env
